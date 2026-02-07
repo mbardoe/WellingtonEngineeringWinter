@@ -1,6 +1,6 @@
 <!-- command: render -->
 
-# Day 8 Lesson Plan  
+# Day 11 Lesson Plan  
 **Topics:** Introduction to the Multimeter and Oscilloscope  
 **Homework:** None (optional practice measurements encouraged)
 
